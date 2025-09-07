@@ -1,0 +1,353 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\cherr.LAPTOP-D4D2IDL7.000\\source\\repos\\StudentMvcApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4E2A9A81-DE70-4CCF-B0A3-5A5445D90511}|StudentMvcApp.Web\\StudentMvcApp.Web.csproj|c:\\users\\cherr.laptop-d4d2idl7.000\\source\\repos\\studentmvcapp\\studentmvcapp.web\\views\\students\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4E2A9A81-DE70-4CCF-B0A3-5A5445D90511}|StudentMvcApp.Web\\StudentMvcApp.Web.csproj|solutionrelative:studentmvcapp.web\\views\\students\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E2A9A81-DE70-4CCF-B0A3-5A5445D90511}|StudentMvcApp.Web\\StudentMvcApp.Web.csproj|c:\\users\\cherr.laptop-d4d2idl7.000\\source\\repos\\studentmvcapp\\studentmvcapp.web\\studentmvcapp.web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4E2A9A81-DE70-4CCF-B0A3-5A5445D90511}|StudentMvcApp.Web\\StudentMvcApp.Web.csproj|solutionrelative:studentmvcapp.web\\studentmvcapp.web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E2A9A81-DE70-4CCF-B0A3-5A5445D90511}|StudentMvcApp.Web\\StudentMvcApp.Web.csproj|c:\\users\\cherr.laptop-d4d2idl7.000\\source\\repos\\studentmvcapp\\studentmvcapp.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4E2A9A81-DE70-4CCF-B0A3-5A5445D90511}|StudentMvcApp.Web\\StudentMvcApp.Web.csproj|solutionrelative:studentmvcapp.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E2A9A81-DE70-4CCF-B0A3-5A5445D90511}|StudentMvcApp.Web\\StudentMvcApp.Web.csproj|c:\\users\\cherr.laptop-d4d2idl7.000\\source\\repos\\studentmvcapp\\studentmvcapp.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E2A9A81-DE70-4CCF-B0A3-5A5445D90511}|StudentMvcApp.Web\\StudentMvcApp.Web.csproj|solutionrelative:studentmvcapp.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7978762-AF3F-4193-9A91-1B44A6B53A52}|StudentMvcApp.Data\\StudentMvcApp.Data.csproj|c:\\users\\cherr.laptop-d4d2idl7.000\\source\\repos\\studentmvcapp\\studentmvcapp.data\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7978762-AF3F-4193-9A91-1B44A6B53A52}|StudentMvcApp.Data\\StudentMvcApp.Data.csproj|solutionrelative:studentmvcapp.data\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7978762-AF3F-4193-9A91-1B44A6B53A52}|StudentMvcApp.Data\\StudentMvcApp.Data.csproj|c:\\users\\cherr.laptop-d4d2idl7.000\\source\\repos\\studentmvcapp\\studentmvcapp.data\\models\\studentdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7978762-AF3F-4193-9A91-1B44A6B53A52}|StudentMvcApp.Data\\StudentMvcApp.Data.csproj|solutionrelative:studentmvcapp.data\\models\\studentdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E2A9A81-DE70-4CCF-B0A3-5A5445D90511}|StudentMvcApp.Web\\StudentMvcApp.Web.csproj|c:\\users\\cherr.laptop-d4d2idl7.000\\source\\repos\\studentmvcapp\\studentmvcapp.web\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4E2A9A81-DE70-4CCF-B0A3-5A5445D90511}|StudentMvcApp.Web\\StudentMvcApp.Web.csproj|solutionrelative:studentmvcapp.web\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55872DDB-66BA-4989-87EF-38D8F056ABDA}|StudentMvcApp.Services\\StudentMvcApp.Services.csproj|c:\\users\\cherr.laptop-d4d2idl7.000\\source\\repos\\studentmvcapp\\studentmvcapp.services\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55872DDB-66BA-4989-87EF-38D8F056ABDA}|StudentMvcApp.Services\\StudentMvcApp.Services.csproj|solutionrelative:studentmvcapp.services\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E2A9A81-DE70-4CCF-B0A3-5A5445D90511}|StudentMvcApp.Web\\StudentMvcApp.Web.csproj|c:\\users\\cherr.laptop-d4d2idl7.000\\source\\repos\\studentmvcapp\\studentmvcapp.web\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E2A9A81-DE70-4CCF-B0A3-5A5445D90511}|StudentMvcApp.Web\\StudentMvcApp.Web.csproj|solutionrelative:studentmvcapp.web\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{900EC556-FAB8-4BF0-BDC5-5523C13661CB}|StudentMvcApp.Entities\\StudentMvcApp.Entities.csproj|c:\\users\\cherr.laptop-d4d2idl7.000\\source\\repos\\studentmvcapp\\studentmvcapp.entities\\studentmvcapp.entities.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{900EC556-FAB8-4BF0-BDC5-5523C13661CB}|StudentMvcApp.Entities\\StudentMvcApp.Entities.csproj|solutionrelative:studentmvcapp.entities\\studentmvcapp.entities.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{900EC556-FAB8-4BF0-BDC5-5523C13661CB}|StudentMvcApp.Entities\\StudentMvcApp.Entities.csproj|c:\\users\\cherr.laptop-d4d2idl7.000\\source\\repos\\studentmvcapp\\studentmvcapp.entities\\dtos\\studentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{900EC556-FAB8-4BF0-BDC5-5523C13661CB}|StudentMvcApp.Entities\\StudentMvcApp.Entities.csproj|solutionrelative:studentmvcapp.entities\\dtos\\studentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55872DDB-66BA-4989-87EF-38D8F056ABDA}|StudentMvcApp.Services\\StudentMvcApp.Services.csproj|c:\\users\\cherr.laptop-d4d2idl7.000\\source\\repos\\studentmvcapp\\studentmvcapp.services\\istudentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55872DDB-66BA-4989-87EF-38D8F056ABDA}|StudentMvcApp.Services\\StudentMvcApp.Services.csproj|solutionrelative:studentmvcapp.services\\istudentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7978762-AF3F-4193-9A91-1B44A6B53A52}|StudentMvcApp.Data\\StudentMvcApp.Data.csproj|c:\\users\\cherr.laptop-d4d2idl7.000\\source\\repos\\studentmvcapp\\studentmvcapp.data\\studentmvcapp.data.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B7978762-AF3F-4193-9A91-1B44A6B53A52}|StudentMvcApp.Data\\StudentMvcApp.Data.csproj|solutionrelative:studentmvcapp.data\\studentmvcapp.data.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E2A9A81-DE70-4CCF-B0A3-5A5445D90511}|StudentMvcApp.Web\\StudentMvcApp.Web.csproj|c:\\users\\cherr.laptop-d4d2idl7.000\\source\\repos\\studentmvcapp\\studentmvcapp.web\\studentmvcapp.web.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{4E2A9A81-DE70-4CCF-B0A3-5A5445D90511}|StudentMvcApp.Web\\StudentMvcApp.Web.csproj|solutionrelative:studentmvcapp.web\\studentmvcapp.web.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55872DDB-66BA-4989-87EF-38D8F056ABDA}|StudentMvcApp.Services\\StudentMvcApp.Services.csproj|c:\\users\\cherr.laptop-d4d2idl7.000\\source\\repos\\studentmvcapp\\studentmvcapp.services\\studentmvcapp.services.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{55872DDB-66BA-4989-87EF-38D8F056ABDA}|StudentMvcApp.Services\\StudentMvcApp.Services.csproj|solutionrelative:studentmvcapp.services\\studentmvcapp.services.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{900EC556-FAB8-4BF0-BDC5-5523C13661CB}|StudentMvcApp.Entities\\StudentMvcApp.Entities.csproj|c:\\users\\cherr.laptop-d4d2idl7.000\\source\\repos\\studentmvcapp\\studentmvcapp.entities\\studentmvcapp.entities.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{900EC556-FAB8-4BF0-BDC5-5523C13661CB}|StudentMvcApp.Entities\\StudentMvcApp.Entities.csproj|solutionrelative:studentmvcapp.entities\\studentmvcapp.entities.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7978762-AF3F-4193-9A91-1B44A6B53A52}|StudentMvcApp.Data\\StudentMvcApp.Data.csproj|c:\\users\\cherr.laptop-d4d2idl7.000\\source\\repos\\studentmvcapp\\studentmvcapp.data\\studentmvcapp.data.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{B7978762-AF3F-4193-9A91-1B44A6B53A52}|StudentMvcApp.Data\\StudentMvcApp.Data.csproj|solutionrelative:studentmvcapp.data\\studentmvcapp.data.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7978762-AF3F-4193-9A91-1B44A6B53A52}|StudentMvcApp.Data\\StudentMvcApp.Data.csproj|c:\\users\\cherr.laptop-d4d2idl7.000\\source\\repos\\studentmvcapp\\studentmvcapp.data\\temp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7978762-AF3F-4193-9A91-1B44A6B53A52}|StudentMvcApp.Data\\StudentMvcApp.Data.csproj|solutionrelative:studentmvcapp.data\\temp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55872DDB-66BA-4989-87EF-38D8F056ABDA}|StudentMvcApp.Services\\StudentMvcApp.Services.csproj|c:\\users\\cherr.laptop-d4d2idl7.000\\source\\repos\\studentmvcapp\\studentmvcapp.services\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55872DDB-66BA-4989-87EF-38D8F056ABDA}|StudentMvcApp.Services\\StudentMvcApp.Services.csproj|solutionrelative:studentmvcapp.services\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{900EC556-FAB8-4BF0-BDC5-5523C13661CB}|StudentMvcApp.Entities\\StudentMvcApp.Entities.csproj|c:\\users\\cherr.laptop-d4d2idl7.000\\source\\repos\\studentmvcapp\\studentmvcapp.entities\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{900EC556-FAB8-4BF0-BDC5-5523C13661CB}|StudentMvcApp.Entities\\StudentMvcApp.Entities.csproj|solutionrelative:studentmvcapp.entities\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7978762-AF3F-4193-9A91-1B44A6B53A52}|StudentMvcApp.Data\\StudentMvcApp.Data.csproj|c:\\users\\cherr.laptop-d4d2idl7.000\\source\\repos\\studentmvcapp\\studentmvcapp.data\\migrations\\20250907133123_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7978762-AF3F-4193-9A91-1B44A6B53A52}|StudentMvcApp.Data\\StudentMvcApp.Data.csproj|solutionrelative:studentmvcapp.data\\migrations\\20250907133123_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "20250907133123_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\cherr.LAPTOP-D4D2IDL7.000\\source\\repos\\StudentMvcApp\\StudentMvcApp.Data\\Migrations\\20250907133123_InitialCreate.cs",
+              "RelativeDocumentMoniker": "StudentMvcApp.Data\\Migrations\\20250907133123_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\cherr.LAPTOP-D4D2IDL7.000\\source\\repos\\StudentMvcApp\\StudentMvcApp.Data\\Migrations\\20250907133123_InitialCreate.cs",
+              "RelativeToolTip": "StudentMvcApp.Data\\Migrations\\20250907133123_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T13:31:24.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\cherr.LAPTOP-D4D2IDL7.000\\source\\repos\\StudentMvcApp\\StudentMvcApp.Web\\Program.cs",
+              "RelativeDocumentMoniker": "StudentMvcApp.Web\\Program.cs",
+              "ToolTip": "C:\\Users\\cherr.LAPTOP-D4D2IDL7.000\\source\\repos\\StudentMvcApp\\StudentMvcApp.Web\\Program.cs",
+              "RelativeToolTip": "StudentMvcApp.Web\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAkwC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T18:16:56.496Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\cherr.LAPTOP-D4D2IDL7.000\\source\\repos\\StudentMvcApp\\StudentMvcApp.Web\\appsettings.json",
+              "RelativeDocumentMoniker": "StudentMvcApp.Web\\appsettings.json",
+              "ToolTip": "C:\\Users\\cherr.LAPTOP-D4D2IDL7.000\\source\\repos\\StudentMvcApp\\StudentMvcApp.Web\\appsettings.json",
+              "RelativeToolTip": "StudentMvcApp.Web\\appsettings.json",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAcwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-05T18:14:16.82Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\cherr.LAPTOP-D4D2IDL7.000\\source\\repos\\StudentMvcApp\\StudentMvcApp.Data\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "StudentMvcApp.Data\\Models\\Student.cs",
+              "ToolTip": "C:\\Users\\cherr.LAPTOP-D4D2IDL7.000\\source\\repos\\StudentMvcApp\\StudentMvcApp.Data\\Models\\Student.cs",
+              "RelativeToolTip": "StudentMvcApp.Data\\Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T18:13:10.887Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StudentDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\cherr.LAPTOP-D4D2IDL7.000\\source\\repos\\StudentMvcApp\\StudentMvcApp.Data\\Models\\StudentDbContext.cs",
+              "RelativeDocumentMoniker": "StudentMvcApp.Data\\Models\\StudentDbContext.cs",
+              "ToolTip": "C:\\Users\\cherr.LAPTOP-D4D2IDL7.000\\source\\repos\\StudentMvcApp\\StudentMvcApp.Data\\Models\\StudentDbContext.cs",
+              "RelativeToolTip": "StudentMvcApp.Data\\Models\\StudentDbContext.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAuwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T17:50:12.356Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\cherr.LAPTOP-D4D2IDL7.000\\source\\repos\\StudentMvcApp\\StudentMvcApp.Web\\Views\\Students\\Index.cshtml",
+              "RelativeDocumentMoniker": "StudentMvcApp.Web\\Views\\Students\\Index.cshtml",
+              "ToolTip": "C:\\Users\\cherr.LAPTOP-D4D2IDL7.000\\source\\repos\\StudentMvcApp\\StudentMvcApp.Web\\Views\\Students\\Index.cshtml",
+              "RelativeToolTip": "StudentMvcApp.Web\\Views\\Students\\Index.cshtml",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAgwBUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-05T18:26:51.743Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\cherr.LAPTOP-D4D2IDL7.000\\source\\repos\\StudentMvcApp\\StudentMvcApp.Web\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "StudentMvcApp.Web\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\cherr.LAPTOP-D4D2IDL7.000\\source\\repos\\StudentMvcApp\\StudentMvcApp.Web\\appsettings.Development.json",
+              "RelativeToolTip": "StudentMvcApp.Web\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-05T18:53:45.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StudentMvcApp.Web.csproj",
+              "DocumentMoniker": "C:\\Users\\cherr.LAPTOP-D4D2IDL7.000\\source\\repos\\StudentMvcApp\\StudentMvcApp.Web\\StudentMvcApp.Web.csproj",
+              "RelativeDocumentMoniker": "StudentMvcApp.Web\\StudentMvcApp.Web.csproj",
+              "ToolTip": "C:\\Users\\cherr.LAPTOP-D4D2IDL7.000\\source\\repos\\StudentMvcApp\\StudentMvcApp.Web\\StudentMvcApp.Web.csproj",
+              "RelativeToolTip": "StudentMvcApp.Web\\StudentMvcApp.Web.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-05T17:42:39.896Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "StudentService.cs",
+              "DocumentMoniker": "C:\\Users\\cherr.LAPTOP-D4D2IDL7.000\\source\\repos\\StudentMvcApp\\StudentMvcApp.Services\\StudentService.cs",
+              "RelativeDocumentMoniker": "StudentMvcApp.Services\\StudentService.cs",
+              "ToolTip": "C:\\Users\\cherr.LAPTOP-D4D2IDL7.000\\source\\repos\\StudentMvcApp\\StudentMvcApp.Services\\StudentService.cs",
+              "RelativeToolTip": "StudentMvcApp.Services\\StudentService.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T17:57:08.167Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "StudentDto.cs",
+              "DocumentMoniker": "C:\\Users\\cherr.LAPTOP-D4D2IDL7.000\\source\\repos\\StudentMvcApp\\StudentMvcApp.Entities\\DTOs\\StudentDto.cs",
+              "RelativeDocumentMoniker": "StudentMvcApp.Entities\\DTOs\\StudentDto.cs",
+              "ToolTip": "C:\\Users\\cherr.LAPTOP-D4D2IDL7.000\\source\\repos\\StudentMvcApp\\StudentMvcApp.Entities\\DTOs\\StudentDto.cs",
+              "RelativeToolTip": "StudentMvcApp.Entities\\DTOs\\StudentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T17:52:30.197Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IStudentService.cs",
+              "DocumentMoniker": "C:\\Users\\cherr.LAPTOP-D4D2IDL7.000\\source\\repos\\StudentMvcApp\\StudentMvcApp.Services\\IStudentService.cs",
+              "RelativeDocumentMoniker": "StudentMvcApp.Services\\IStudentService.cs",
+              "ToolTip": "C:\\Users\\cherr.LAPTOP-D4D2IDL7.000\\source\\repos\\StudentMvcApp\\StudentMvcApp.Services\\IStudentService.cs",
+              "RelativeToolTip": "StudentMvcApp.Services\\IStudentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T17:56:20.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "StudentsController.cs",
+              "DocumentMoniker": "C:\\Users\\cherr.LAPTOP-D4D2IDL7.000\\source\\repos\\StudentMvcApp\\StudentMvcApp.Web\\Controllers\\StudentsController.cs",
+              "RelativeDocumentMoniker": "StudentMvcApp.Web\\Controllers\\StudentsController.cs",
+              "ToolTip": "C:\\Users\\cherr.LAPTOP-D4D2IDL7.000\\source\\repos\\StudentMvcApp\\StudentMvcApp.Web\\Controllers\\StudentsController.cs",
+              "RelativeToolTip": "StudentMvcApp.Web\\Controllers\\StudentsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T18:23:10.356Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "StudentMvcApp.Entities.csproj",
+              "DocumentMoniker": "C:\\Users\\cherr.LAPTOP-D4D2IDL7.000\\source\\repos\\StudentMvcApp\\StudentMvcApp.Entities\\StudentMvcApp.Entities.csproj",
+              "RelativeDocumentMoniker": "StudentMvcApp.Entities\\StudentMvcApp.Entities.csproj",
+              "ToolTip": "C:\\Users\\cherr.LAPTOP-D4D2IDL7.000\\source\\repos\\StudentMvcApp\\StudentMvcApp.Entities\\StudentMvcApp.Entities.csproj",
+              "RelativeToolTip": "StudentMvcApp.Entities\\StudentMvcApp.Entities.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-05T17:51:16.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "StudentMvcApp.Data.csproj",
+              "DocumentMoniker": "C:\\Users\\cherr.LAPTOP-D4D2IDL7.000\\source\\repos\\StudentMvcApp\\StudentMvcApp.Data\\StudentMvcApp.Data.csproj",
+              "RelativeDocumentMoniker": "StudentMvcApp.Data\\StudentMvcApp.Data.csproj",
+              "ToolTip": "C:\\Users\\cherr.LAPTOP-D4D2IDL7.000\\source\\repos\\StudentMvcApp\\StudentMvcApp.Data\\StudentMvcApp.Data.csproj",
+              "RelativeToolTip": "StudentMvcApp.Data\\StudentMvcApp.Data.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-05T17:06:04.982Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "StudentMvcApp.Web",
+              "DocumentMoniker": "C:\\Users\\cherr.LAPTOP-D4D2IDL7.000\\source\\repos\\StudentMvcApp\\StudentMvcApp.Web\\StudentMvcApp.Web.csproj",
+              "RelativeDocumentMoniker": "StudentMvcApp.Web\\StudentMvcApp.Web.csproj",
+              "ToolTip": "C:\\Users\\cherr.LAPTOP-D4D2IDL7.000\\source\\repos\\StudentMvcApp\\StudentMvcApp.Web\\StudentMvcApp.Web.csproj",
+              "RelativeToolTip": "StudentMvcApp.Web\\StudentMvcApp.Web.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-05T17:48:31.951Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "StudentMvcApp.Services",
+              "DocumentMoniker": "C:\\Users\\cherr.LAPTOP-D4D2IDL7.000\\source\\repos\\StudentMvcApp\\StudentMvcApp.Services\\StudentMvcApp.Services.csproj",
+              "RelativeDocumentMoniker": "StudentMvcApp.Services\\StudentMvcApp.Services.csproj",
+              "ToolTip": "C:\\Users\\cherr.LAPTOP-D4D2IDL7.000\\source\\repos\\StudentMvcApp\\StudentMvcApp.Services\\StudentMvcApp.Services.csproj",
+              "RelativeToolTip": "StudentMvcApp.Services\\StudentMvcApp.Services.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-05T17:40:40.471Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "StudentMvcApp.Entities",
+              "DocumentMoniker": "C:\\Users\\cherr.LAPTOP-D4D2IDL7.000\\source\\repos\\StudentMvcApp\\StudentMvcApp.Entities\\StudentMvcApp.Entities.csproj",
+              "RelativeDocumentMoniker": "StudentMvcApp.Entities\\StudentMvcApp.Entities.csproj",
+              "ToolTip": "C:\\Users\\cherr.LAPTOP-D4D2IDL7.000\\source\\repos\\StudentMvcApp\\StudentMvcApp.Entities\\StudentMvcApp.Entities.csproj",
+              "RelativeToolTip": "StudentMvcApp.Entities\\StudentMvcApp.Entities.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-05T17:40:34.491Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "StudentMvcApp.Data",
+              "DocumentMoniker": "C:\\Users\\cherr.LAPTOP-D4D2IDL7.000\\source\\repos\\StudentMvcApp\\StudentMvcApp.Data\\StudentMvcApp.Data.csproj",
+              "RelativeDocumentMoniker": "StudentMvcApp.Data\\StudentMvcApp.Data.csproj",
+              "ToolTip": "C:\\Users\\cherr.LAPTOP-D4D2IDL7.000\\source\\repos\\StudentMvcApp\\StudentMvcApp.Data\\StudentMvcApp.Data.csproj",
+              "RelativeToolTip": "StudentMvcApp.Data\\StudentMvcApp.Data.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-05T17:40:24.413Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Temp.cs",
+              "DocumentMoniker": "C:\\Users\\cherr.LAPTOP-D4D2IDL7.000\\source\\repos\\StudentMvcApp\\StudentMvcApp.Data\\Temp.cs",
+              "RelativeDocumentMoniker": "StudentMvcApp.Data\\Temp.cs",
+              "ToolTip": "C:\\Users\\cherr.LAPTOP-D4D2IDL7.000\\source\\repos\\StudentMvcApp\\StudentMvcApp.Data\\Temp.cs",
+              "RelativeToolTip": "StudentMvcApp.Data\\Temp.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T17:33:46.714Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\cherr.LAPTOP-D4D2IDL7.000\\source\\repos\\StudentMvcApp\\StudentMvcApp.Services\\Class1.cs",
+              "RelativeDocumentMoniker": "StudentMvcApp.Services\\Class1.cs",
+              "ToolTip": "C:\\Users\\cherr.LAPTOP-D4D2IDL7.000\\source\\repos\\StudentMvcApp\\StudentMvcApp.Services\\Class1.cs",
+              "RelativeToolTip": "StudentMvcApp.Services\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T17:01:50.367Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\cherr.LAPTOP-D4D2IDL7.000\\source\\repos\\StudentMvcApp\\StudentMvcApp.Entities\\Class1.cs",
+              "RelativeDocumentMoniker": "StudentMvcApp.Entities\\Class1.cs",
+              "ToolTip": "C:\\Users\\cherr.LAPTOP-D4D2IDL7.000\\source\\repos\\StudentMvcApp\\StudentMvcApp.Entities\\Class1.cs",
+              "RelativeToolTip": "StudentMvcApp.Entities\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T17:00:40.581Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
